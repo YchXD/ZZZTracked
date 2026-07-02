@@ -57,13 +57,12 @@ To run this project, you will need to add the following environment variables to
 
 ## Widget configuration
 
-If you wants it to be the same, use the `widget-config.json` and use Discord Widget Configurator Chrome extension
+If you want it to be the same, use the `widget-config.json` and use Discord Widget Configurator Chrome extension
 
 
 ## Website Preview
 
-tba
-
+https://zzztracked.vercel.app/
 
 ## Shoutout to
 
